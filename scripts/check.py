@@ -13,6 +13,14 @@ REQUIRED_FILES = [
     "references/sites.md",
     "references/report-template.md",
     "scripts/check.py",
+    "scripts/clients/coconala/client.py",
+    "scripts/clients/coconala/README.md",
+    "scripts/clients/crowdworks/client.py",
+    "scripts/clients/crowdworks/README.md",
+    "scripts/clients/levtech/client.py",
+    "scripts/clients/levtech/README.md",
+    "scripts/clients/lancers/client.py",
+    "scripts/clients/lancers/README.md",
 ]
 
 REQUIRED_SKILL_PHRASES = [
