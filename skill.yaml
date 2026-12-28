@@ -1,0 +1,5 @@
+name: "case_research"
+title: "Case Research"
+description: "Research which kinds of freelance jobs are currently active on Coconala, CrowdWorks, Lancers, and Levtech Freelance (side-job listings) in Japanese, browsing only without login or applications: same-metrics surveys of newest open listings (categories, budgets, applicant counts, AI-keyword share) and keyword deep-dives with A-D classification, explicit sampling limits, and a markdown report."
+category: "Work and knowledge"
+include_in_prompt: false
