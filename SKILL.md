@@ -71,7 +71,7 @@
 いずれも `--keyword` / `--pages` / `--json` 対応（ランサーズ除く）。
 
 - ココナラ `scripts/clients/coconala/client.py`：一覧HTML埋め込みの `window.__NUXT__` を読む。応募人数・カテゴリ名・予算・期限・本文まで取得可（1ページ40件）
-- クラウドワークス `scripts/clients/crowdworks/client.py`：検索ページ埋め込みJSONを読む。応募人数とカテゴリ名は取得不可（カテゴリIDのみ、1ページ50件）
+- クラウドワークス `scripts/clients/crowdworks/client.py`：検索ページ埋め込みJSONを読む。応募人数とカテゴリ名は取得不可（カテゴリIDのみ、1ページ50件）。`--employer ID` で発注者の募集実績（カテゴリ名・契約金額目安・募集中/契約有無、1ページ20件）と発注者要約も取得可（2026-12-29追加）。`--details` で各案件の掲載日・応募/契約人数・本文を詳細ページから補えるが、案件数分の取得になるため間隔を空け、403/429では打ち切る
 - レバテック `scripts/clients/levtech/client.py`：サーバー描画の案件カードをHTML解析する。単価上限・特徴ラベル取得可、公開分のみ（1ページ38件）。HTML構造依存で壊れやすい
 - ランサーズ `scripts/clients/lancers/client.py`：直接取得はHTTP 405で拒否されるため未成立。Chrome拡張経由の閲覧が前提。回避策は使わない
 

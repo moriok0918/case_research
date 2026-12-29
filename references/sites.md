@@ -54,7 +54,7 @@
 ## 試作クライアント（2026-12-28検証）
 
 - ココナラ：一覧HTMLの `window.__NUXT__` に案件一覧が入っている。応募人数・カテゴリ名まで取れる。robots.txtで `/requests` は禁止対象外
-- クラウドワークス：検索ページの `vue-container` 属性にJSONが入っている。応募人数・カテゴリ名は含まれない。robots.txtで `/api/` は禁止（`/api/v3/public/` のみ許可）、`/public/jobs` は禁止対象外
+- クラウドワークス：検索ページの `vue-container` 属性にJSONが入っている。応募人数・カテゴリ名は含まれない。発注者履歴ページ（`/public/employers/{ID}/job_offers`、1ページ20件）には `job-offers-container` と `employer-profile-container` の埋め込みJSONがあり、カテゴリ名・契約金額目安・募集中/契約有無と発注者要約が取れる（2026-12-29検証、総件数29件で一致）。案件詳細ページには埋め込みJSONがなく、掲載日・人数・本文は描画テキスト解析になる。robots.txtで `/api/` は禁止（`/api/v3/public/` のみ許可）、`/public/jobs` と `/public/employers` は禁止対象外
 - レバテック：埋め込みJSONはなく、サーバー描画カードのHTML解析。robots.txtで `/project/sidejob/` は禁止対象外
 - ランサーズ：直接取得はHTTP 405で拒否。robots.txtでは禁止対象外だが実際は拒否される。Chrome拡張経由のみ
 - 共通：利用規約上の自動取得の扱いは未確認。定期実行前に確認すること
